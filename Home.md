@@ -1,1 +1,1 @@
-Welcome to the Diploma-Project wiki!
+The main purpose of this project is to provide a solution to speedup the search procedure in a big volume of log files.
